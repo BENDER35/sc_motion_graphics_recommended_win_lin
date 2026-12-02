@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+f7f42e2368b3e2d19e372308961a85ae6c7045017476dcb0a6dfacbb623639c9  sc_motion_graphics_recommended_win_lin_v1.0.0.zip
+147f5cdcb4d872f182f6cc629c166f84fe30dc17192f6b10ff22a15d6c5c578a  install_motion_graphics_recommended.ps1
